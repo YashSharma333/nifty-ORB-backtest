@@ -10,8 +10,6 @@ COST_POINTS = 5          # assumed cost per trade, in points
 START_CAPITAL = 300000   # assumption
 RANGES = [2, 3, 4, 6, 9]   # candles: 10, 15, 20, 30, 45 minutes
 COSTS = [0, 5, 10, 20, 30, 40]   # points per trade
-# MAIN_RANGE = 3           # 3 candles = 15 minutes (main rule)
-
 
 # 1. Strategy for one day
 def trade_one_day(day, n):
